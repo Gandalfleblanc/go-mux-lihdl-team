@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T01:03:40Z",
+  "generated_at": "2026-12-08T06:22:51Z",
   "entries": {
     "10007": {
       "tmdb_id": "10007",
@@ -217,6 +217,14 @@
       "updated_at": "2026-05-04T22:27:05.934000+00:00",
       "thread_id": "1500987159988011068",
       "last_message_id": "1500987159988011068"
+    },
+    "1086260": {
+      "tmdb_id": "1086260",
+      "url": "https://discord.com/channels/994006546805694474/1579450358298710067/1579450358298710067",
+      "title": "The.Astronaut.2025.CUSTOM.MULTi.VFi.1080p.BLURAY.REMUX.AC3.5.1.H264.AVC-LiHDL",
+      "updated_at": "2026-12-07T10:51:50.187000+00:00",
+      "thread_id": "1579450358298710067",
+      "last_message_id": "1579450358298710067"
     },
     "10877": {
       "tmdb_id": "10877",
@@ -1290,6 +1298,14 @@
       "thread_id": "1509544924289175573",
       "last_message_id": "1509544974771949568"
     },
+    "1437939": {
+      "tmdb_id": "1437939",
+      "url": "https://discord.com/channels/994006546805694474/1579443840459214999/1579443840459214999",
+      "title": "Cocorico.2.2026.VOF.1080p.BluRay.Remux.AVC.Dolby.True.HD.Radars",
+      "updated_at": "2026-12-07T10:25:56.213000+00:00",
+      "thread_id": "1579443840459214999",
+      "last_message_id": "1579443840459214999"
+    },
     "1439112": {
       "tmdb_id": "1439112",
       "url": "https://discord.com/channels/994006546805694474/1555564203635507222/1555564203635507222",
@@ -1336,7 +1352,7 @@
       "title": "Next.Avengers.Heroes.of.Tomorrow.2008.CUSTOM.MULTi.VFi.1080p.BluRay.REMUX.AC3.2.0.DTS-HD.MA.7.1.AVC-",
       "updated_at": "2026-12-06T22:48:54.930000+00:00",
       "thread_id": "1579268429284769916",
-      "last_message_id": "1579268429284769916"
+      "last_message_id": "1579553597958397984"
     },
     "1464374": {
       "tmdb_id": "1464374",
@@ -1434,6 +1450,14 @@
       "thread_id": "1565446181667213402",
       "last_message_id": "1565446181667213402"
     },
+    "151227": {
+      "tmdb_id": "151227",
+      "url": "https://discord.com/channels/994006546805694474/1579445468054814780/1579445468054814780",
+      "title": "Mayrig.1991.FRENCH.1080p.WEBDL.AAC.x264-S3HD",
+      "updated_at": "2026-12-07T10:32:24.262000+00:00",
+      "thread_id": "1579445468054814780",
+      "last_message_id": "1579445468054814780"
+    },
     "1523": {
       "tmdb_id": "1523",
       "url": "https://discord.com/channels/994006546805694474/1532014563438891079/1532014563438891079",
@@ -1449,6 +1473,14 @@
       "updated_at": "2026-12-03T17:08:34.452000+00:00",
       "thread_id": "1578095615995289611",
       "last_message_id": "1578095654142742628"
+    },
+    "1531453": {
+      "tmdb_id": "1531453",
+      "url": "https://discord.com/channels/994006546805694474/1579440736250761256/1579440736250761256",
+      "title": "lbator.84.L.Atlantis.De.Ma.Jeunesse.1982.MULTI.VFI.1080p.BluRay.REMUX.PCM.2.0.AVC-Psaro",
+      "updated_at": "2026-12-07T10:13:36.112000+00:00",
+      "thread_id": "1579440736250761256",
+      "last_message_id": "1579440736250761256"
     },
     "15347": {
       "tmdb_id": "15347",
@@ -3594,6 +3626,14 @@
       "thread_id": "1510318864649687070",
       "last_message_id": "1513958418291884043"
     },
+    "51859": {
+      "tmdb_id": "51859",
+      "url": "https://discord.com/channels/994006546805694474/1579447788612091997/1579447788612091997",
+      "title": "Trigun.Badlands.Rumble.2010.MULTi.1080p.BluRay.Remux-RaDiuM",
+      "updated_at": "2026-12-07T10:41:37.526000+00:00",
+      "thread_id": "1579447788612091997",
+      "last_message_id": "1579447788612091997"
+    },
     "529210": {
       "tmdb_id": "529210",
       "url": "https://discord.com/channels/994006546805694474/1567885979908448317/1567885979908448317",
@@ -3857,6 +3897,14 @@
       "updated_at": "2026-08-18T05:16:21.626000+00:00",
       "thread_id": "1539140879913328660",
       "last_message_id": "1539140921088675850"
+    },
+    "620256": {
+      "tmdb_id": "620256",
+      "url": "https://discord.com/channels/994006546805694474/1579585783097073855/1579585783097073855",
+      "title": "Long.Gone.Wild.2019.CUSTOM.MULTi.VFi.1080p.AMZN.WEB-DL.AC3.2.0.EAC.2.0.H264-LiHDL",
+      "updated_at": "2026-12-07T19:49:57.975000+00:00",
+      "thread_id": "1579585783097073855",
+      "last_message_id": "1579585783097073855"
     },
     "620725": {
       "tmdb_id": "620725",
