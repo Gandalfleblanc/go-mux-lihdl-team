@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T22:40:17Z",
+  "generated_at": "2026-12-19T21:57:08Z",
   "entries": {
     "10007": {
       "tmdb_id": "10007",
@@ -57,6 +57,14 @@
       "updated_at": "2026-11-08T21:03:40.030000+00:00",
       "thread_id": "1569095082437513378",
       "last_message_id": "1569095123122393281"
+    },
+    "1021679": {
+      "tmdb_id": "1021679",
+      "url": "https://discord.com/channels/994006546805694474/1583942273756831806/1583942273756831806",
+      "title": "Versailles.no.Bara.Movie.2025.MULTI.1080p.BDRip.CUSTOM.x264.DTSHDMA.DTS.PCM.EAC3-KuroNeko",
+      "updated_at": "2026-12-19T20:21:06.288000+00:00",
+      "thread_id": "1583942273756831806",
+      "last_message_id": "1583942273756831806"
     },
     "10234": {
       "tmdb_id": "10234",
@@ -498,6 +506,14 @@
       "thread_id": "1513262404308566157",
       "last_message_id": "1513262404308566157"
     },
+    "11513": {
+      "tmdb_id": "11513",
+      "url": "https://discord.com/channels/994006546805694474/1583935166940713162/1583935166940713162",
+      "title": "Cobra.Verde.1987.CUSTOM.DUAL.VFi.1080p.BLURAY.REMUX.AC3.2.0.H264.AVC-LiHDL",
+      "updated_at": "2026-12-19T19:52:51.891000+00:00",
+      "thread_id": "1583935166940713162",
+      "last_message_id": "1583935166940713162"
+    },
     "1159559": {
       "tmdb_id": "1159559",
       "url": "https://discord.com/channels/994006546805694474/1513262519668703485/1513262519668703485",
@@ -529,6 +545,14 @@
       "updated_at": "2026-11-06T13:57:29.015000+00:00",
       "thread_id": "1568263054095941753",
       "last_message_id": "1568263054095941753"
+    },
+    "11643": {
+      "tmdb_id": "11643",
+      "url": "https://discord.com/channels/994006546805694474/1583870942080139425/1583870942080139425",
+      "title": "If.Its.Tuesday.This.Must.Be.Belgium.1969.CUSTOM.MULTi.VFi.1080p.BLURAY.REMUX.AC3.2.0.H264.AVC-LiHDL",
+      "updated_at": "2026-12-19T15:37:39.491000+00:00",
+      "thread_id": "1583870942080139425",
+      "last_message_id": "1583870942080139425"
     },
     "11648": {
       "tmdb_id": "11648",
@@ -601,6 +625,14 @@
       "updated_at": "2026-06-16T16:55:15.964000+00:00",
       "thread_id": "1516486329741873163",
       "last_message_id": "1516486395877920869"
+    },
+    "1179684": {
+      "tmdb_id": "1179684",
+      "url": "https://discord.com/channels/994006546805694474/1583942575025430578/1583942575025430578",
+      "title": "Amsterdamned.II.2025.CUSTOM.DUAL.VFi.1080p.BLURAY.REMUX.AC3.2.0.H264.AVC-LiHDL",
+      "updated_at": "2026-12-19T20:22:18.116000+00:00",
+      "thread_id": "1583942575025430578",
+      "last_message_id": "1583942575025430578"
     },
     "118406": {
       "tmdb_id": "118406",
@@ -802,6 +834,14 @@
       "thread_id": "1526488076979933254",
       "last_message_id": "1526488099633238077"
     },
+    "1252309": {
+      "tmdb_id": "1252309",
+      "url": "https://discord.com/channels/994006546805694474/1583935078835294219/1583935078835294219",
+      "title": "Ask.Me.What.You.Want.2024.CUSTOM.MULTi.VFi.1080p.BLURAY.REMUX.AC3.5.1.H264.AVC-LiHDL",
+      "updated_at": "2026-12-19T19:52:30.885000+00:00",
+      "thread_id": "1583935078835294219",
+      "last_message_id": "1583935078835294219"
+    },
     "1257009": {
       "tmdb_id": "1257009",
       "url": "https://discord.com/channels/994006546805694474/1578102301892149390/1578102301892149390",
@@ -961,6 +1001,14 @@
       "updated_at": "2026-06-21T08:06:22.943000+00:00",
       "thread_id": "1518165171133223042",
       "last_message_id": "1518165270517121065"
+    },
+    "1295400": {
+      "tmdb_id": "1295400",
+      "url": "https://discord.com/channels/994006546805694474/1583870848400494712/1583870848400494712",
+      "title": "Den.Sidste.Viking.2025.CUSTOM.MULTi.VFi.1080p.BLURAY.REMUX.AC3.5.1.H264.AVC-LiHDL",
+      "updated_at": "2026-12-19T15:37:17.156000+00:00",
+      "thread_id": "1583870848400494712",
+      "last_message_id": "1583870848400494712"
     },
     "1297842": {
       "tmdb_id": "1297842",
@@ -1610,6 +1658,14 @@
       "thread_id": "1561420761099411577",
       "last_message_id": "1561420810563100895"
     },
+    "1543831": {
+      "tmdb_id": "1543831",
+      "url": "https://discord.com/channels/994006546805694474/1583934918042320948/1583934918042320948",
+      "title": "Speed.Train.2025.CUSTOM.DUAL.VFi.1080p.BLURAY.REMUX.AC3.2.0.H264.AVC-LiHDL",
+      "updated_at": "2026-12-19T19:51:52.549000+00:00",
+      "thread_id": "1583934918042320948",
+      "last_message_id": "1583934918042320948"
+    },
     "1546": {
       "tmdb_id": "1546",
       "url": "https://discord.com/channels/994006546805694474/1567656134628868146/1567656134628868146",
@@ -1833,6 +1889,14 @@
       "updated_at": "2026-11-11T19:33:23.670000+00:00",
       "thread_id": "1570159528174026813",
       "last_message_id": "1570159528174026813"
+    },
+    "177335": {
+      "tmdb_id": "177335",
+      "url": "https://discord.com/channels/994006546805694474/1583934999273545888/1583934999273545888",
+      "title": "Alamo.Bay.1985.CUSTOM.MULTi.VFi.1080p.BLURAY.REMUX.AC3.2.0.H264.AVC-LiHDL",
+      "updated_at": "2026-12-19T19:52:11.916000+00:00",
+      "thread_id": "1583934999273545888",
+      "last_message_id": "1583934999273545888"
     },
     "177494": {
       "tmdb_id": "177494",
@@ -2097,6 +2161,14 @@
       "updated_at": "2026-10-07T04:20:38.606000+00:00",
       "thread_id": "1557246251551166544",
       "last_message_id": "1557246302469750884"
+    },
+    "21348": {
+      "tmdb_id": "21348",
+      "url": "https://discord.com/channels/994006546805694474/1583943561064353792/1583943561064353792",
+      "title": "Kirikou.et.la.sorcière.a.k.a.Kirikou.and.the.Sorceress.1998.1080p.Blu-ray.Remux.AVC.DTS-HD.HR.5.1-KR",
+      "updated_at": "2026-12-19T20:26:13.206000+00:00",
+      "thread_id": "1583943561064353792",
+      "last_message_id": "1583943561064353792"
     },
     "21683": {
       "tmdb_id": "21683",
@@ -2682,6 +2754,14 @@
       "thread_id": "1532309339212091596",
       "last_message_id": "1532309370413645916"
     },
+    "30527": {
+      "tmdb_id": "30527",
+      "url": "https://discord.com/channels/994006546805694474/1583835996246507571/1583835996246507571",
+      "title": "Shake.Hands.with.The.Devil.2007.CUSTOM.MULTi.VFi.1080p.WEB-DL.AC3.5.1.AC3.2.0.H264-LiHDL",
+      "updated_at": "2026-12-19T13:18:47.755000+00:00",
+      "thread_id": "1583835996246507571",
+      "last_message_id": "1583835996246507571"
+    },
     "30670": {
       "tmdb_id": "30670",
       "url": "https://discord.com/channels/994006546805694474/1571632547337871512/1571632547337871512",
@@ -3017,6 +3097,14 @@
       "updated_at": "2026-06-29T04:40:22.418000+00:00",
       "thread_id": "1521012430258442310",
       "last_message_id": "1521012449720008766"
+    },
+    "36196": {
+      "tmdb_id": "36196",
+      "url": "https://discord.com/channels/994006546805694474/1583935259462991982/1583935259462991982",
+      "title": "Party.Girl.1995.CUSTOM.MULTi.VFi.1080p.BLURAY.REMUX.AC3.2.0.H264.AVC-LiHDL",
+      "updated_at": "2026-12-19T19:53:13.950000+00:00",
+      "thread_id": "1583935259462991982",
+      "last_message_id": "1583935259462991982"
     },
     "36321": {
       "tmdb_id": "36321",
