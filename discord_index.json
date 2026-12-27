@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T22:39:35Z",
+  "generated_at": "2026-12-27T22:48:20Z",
   "entries": {
     "10007": {
       "tmdb_id": "10007",
@@ -41,6 +41,14 @@
       "updated_at": "2026-11-12T17:04:39.425000+00:00",
       "thread_id": "1570484485043265596",
       "last_message_id": "1570484485043265596"
+    },
+    "10110": {
+      "tmdb_id": "10110",
+      "url": "https://discord.com/channels/994006546805694474/1586822614507192470/1586822614507192470",
+      "title": "Empire.Du.Soleil.1987.MULTI.VFF.1080p.BluRay.REMUX.DTS.HD.MA.5.1.AVC-DEMS",
+      "updated_at": "2026-12-27T19:06:33.037000+00:00",
+      "thread_id": "1586822614507192470",
+      "last_message_id": "1586822648921591908"
     },
     "101421": {
       "tmdb_id": "101421",
@@ -538,6 +546,14 @@
       "thread_id": "1583935166940713162",
       "last_message_id": "1583935166940713162"
     },
+    "11519": {
+      "tmdb_id": "11519",
+      "url": "https://discord.com/channels/994006546805694474/1586795225060343869/1586795225060343869",
+      "title": "1941.1979.Theatrical.version.MULTi.VFF.1080p.BluRay.REMUX.DTS-HDMA.5.1",
+      "updated_at": "2026-12-27T17:17:42.884000+00:00",
+      "thread_id": "1586795225060343869",
+      "last_message_id": "1586795260481241163"
+    },
     "11589": {
       "tmdb_id": "11589",
       "url": "https://discord.com/channels/994006546805694474/1585418808032628819/1585418808032628819",
@@ -674,6 +690,14 @@
       "thread_id": "1583942575025430578",
       "last_message_id": "1583942575025430578"
     },
+    "11831": {
+      "tmdb_id": "11831",
+      "url": "https://discord.com/channels/994006546805694474/1586846195949633699/1586846195949633699",
+      "title": "Amistad.1997.CUSTOM.MULTi.VFi.1080p.BluRay.REMUX.AC3.5.1.DTS-HD.MA.5.1.AVC-LiHDL",
+      "updated_at": "2026-12-27T20:40:15.291000+00:00",
+      "thread_id": "1586846195949633699",
+      "last_message_id": "1586846236173140018"
+    },
     "118406": {
       "tmdb_id": "118406",
       "url": "https://discord.com/channels/994006546805694474/1491060548123627530/1491060548123627530",
@@ -681,6 +705,14 @@
       "updated_at": "2026-04-07T13:02:17.238000+00:00",
       "thread_id": "1491060548123627530",
       "last_message_id": "1491060566167523480"
+    },
+    "1185806": {
+      "tmdb_id": "1185806",
+      "url": "https://discord.com/channels/994006546805694474/1586761097359134832/1586761097359134832",
+      "title": "Paw.Patrol.The.Dino.Movie.2026.CUSTOM.MULTi.VFi.1080p.BLURAY.REMUX.AC3.5.1.H264.AVC-LiHDL",
+      "updated_at": "2026-12-27T15:02:06.206000+00:00",
+      "thread_id": "1586761097359134832",
+      "last_message_id": "1586761097359134832"
     },
     "12120": {
       "tmdb_id": "12120",
@@ -1498,6 +1530,14 @@
       "thread_id": "1567843730097176717",
       "last_message_id": "1567843730097176717"
     },
+    "14328": {
+      "tmdb_id": "14328",
+      "url": "https://discord.com/channels/994006546805694474/1586761267551412285/1586761267551412285",
+      "title": "The.Paper.Chase.1973.CUSTOM.MULTi.VFi.1080p.BLURAY.REMUX.AC3.2.0.H264.AVC-LiHDL",
+      "updated_at": "2026-12-27T15:02:46.783000+00:00",
+      "thread_id": "1586761267551412285",
+      "last_message_id": "1586761267551412285"
+    },
     "1433367": {
       "tmdb_id": "1433367",
       "url": "https://discord.com/channels/994006546805694474/1561418720730157217/1561418720730157217",
@@ -2026,6 +2066,14 @@
       "thread_id": "1582460188298969188",
       "last_message_id": "1582460188298969188"
     },
+    "17578": {
+      "tmdb_id": "17578",
+      "url": "https://discord.com/channels/994006546805694474/1586857039609471130/1586857039609471130",
+      "title": "Les.Aventures.De.Tintin.Le.Secret.De.La.Licorne.2011.MULTI.VFF.1080p.BLURAY.REMUX.DTS.HD.MA.7.1.AVC-",
+      "updated_at": "2026-12-27T21:23:20.621000+00:00",
+      "thread_id": "1586857039609471130",
+      "last_message_id": "1586857073726066718"
+    },
     "17581": {
       "tmdb_id": "17581",
       "url": "https://discord.com/channels/994006546805694474/1491344865781612625/1491344865781612625",
@@ -2257,6 +2305,14 @@
       "updated_at": "2026-12-25T20:00:09.252000+00:00",
       "thread_id": "1586111328559435887",
       "last_message_id": "1586111362395013251"
+    },
+    "20015": {
+      "tmdb_id": "20015",
+      "url": "https://discord.com/channels/994006546805694474/1586710183915298836/1586710183915298836",
+      "title": "KM 31 2006 FRENCH VFi 1080p WEB-DL",
+      "updated_at": "2026-12-27T11:39:47.495000+00:00",
+      "thread_id": "1586710183915298836",
+      "last_message_id": "1586710183915298836"
     },
     "200502": {
       "tmdb_id": "200502",
@@ -3026,6 +3082,14 @@
       "thread_id": "1565080405785190510",
       "last_message_id": "1565080405785190510"
     },
+    "313995": {
+      "tmdb_id": "313995",
+      "url": "https://discord.com/channels/994006546805694474/1586828516136194118/1586828516136194118",
+      "title": "Little.Houdini.2014.1080p.VUDU.WEB-DL.DUAL.DDP2.0.H.264-iCX.mkv",
+      "updated_at": "2026-12-27T19:30:00.095000+00:00",
+      "thread_id": "1586828516136194118",
+      "last_message_id": "1586828567986176233"
+    },
     "31432": {
       "tmdb_id": "31432",
       "url": "https://discord.com/channels/994006546805694474/1574060234664706078/1574060234664706078",
@@ -3201,6 +3265,14 @@
       "updated_at": "2026-08-08T10:42:56.761000+00:00",
       "thread_id": "1535599189210435624",
       "last_message_id": "1535599258882015338"
+    },
+    "335578": {
+      "tmdb_id": "335578",
+      "url": "https://discord.com/channels/994006546805694474/1586789283086344242/1586789283086344242",
+      "title": "[Elysium] Land.of.Mine.2015.CUSTOM.MULTi.VFi.1080p.BLURAY.REMUX.AC3.5.1.H264.AVC-LiHDL",
+      "updated_at": "2026-12-27T16:54:06.207000+00:00",
+      "thread_id": "1586789283086344242",
+      "last_message_id": "1586789315638468799"
     },
     "33570": {
       "tmdb_id": "33570",
@@ -3978,6 +4050,14 @@
       "thread_id": "1568964717710671994",
       "last_message_id": "1568964717710671994"
     },
+    "473415": {
+      "tmdb_id": "473415",
+      "url": "https://discord.com/channels/994006546805694474/1586798374542118964/1586798374542118964",
+      "title": "Voyeur.2017.DOC.MULTi.1080p.NF.WEB.x264-BYOR",
+      "updated_at": "2026-12-27T17:30:13.779000+00:00",
+      "thread_id": "1586798374542118964",
+      "last_message_id": "1586798374542118964"
+    },
     "475040": {
       "tmdb_id": "475040",
       "url": "https://discord.com/channels/994006546805694474/1567879672472281098/1567879672472281098",
@@ -4250,6 +4330,14 @@
       "thread_id": "1579447788612091997",
       "last_message_id": "1579447788612091997"
     },
+    "52790": {
+      "tmdb_id": "52790",
+      "url": "https://discord.com/channels/994006546805694474/1586710342858309712/1586710342858309712",
+      "title": "The basket 2000 FRENCH VFi 1080p WEB-DL",
+      "updated_at": "2026-12-27T11:40:25.390000+00:00",
+      "thread_id": "1586710342858309712",
+      "last_message_id": "1586710342858309712"
+    },
     "529210": {
       "tmdb_id": "529210",
       "url": "https://discord.com/channels/994006546805694474/1567885979908448317/1567885979908448317",
@@ -4385,6 +4473,14 @@
       "updated_at": "2026-11-10T14:13:26.006000+00:00",
       "thread_id": "1569716619469656137",
       "last_message_id": "1569716619469656137"
+    },
+    "57212": {
+      "tmdb_id": "57212",
+      "url": "https://discord.com/channels/994006546805694474/1586874439436607811/1586874439436607811",
+      "title": "War.Horse.2011.Multi.VFF.1080p.BluRay.REMUX.DTS.HD.MA.5.1.AVC-Freek911",
+      "updated_at": "2026-12-27T22:32:29.063000+00:00",
+      "thread_id": "1586874439436607811",
+      "last_message_id": "1586874477063577683"
     },
     "57389": {
       "tmdb_id": "57389",
@@ -5122,6 +5218,14 @@
       "thread_id": "1574841220902035508",
       "last_message_id": "1574841220902035508"
     },
+    "840": {
+      "tmdb_id": "840",
+      "url": "https://discord.com/channels/994006546805694474/1586788868252770314/1586788868252770314",
+      "title": "Close.Encounters.Of.The.Third.Kind.1977.DC.CUSTOM.MULTi.VFi.1080p.BluRay.REMUX.DTS-HD.MA.5.1.DTS-HD.",
+      "updated_at": "2026-12-27T16:52:27.303000+00:00",
+      "thread_id": "1586788868252770314",
+      "last_message_id": "1586788919075282955"
+    },
     "840464": {
       "tmdb_id": "840464",
       "url": "https://discord.com/channels/994006546805694474/1501633814621851659/1501633814621851659",
@@ -5161,6 +5265,14 @@
       "updated_at": "2026-11-08T12:28:58.614000+00:00",
       "thread_id": "1568965556391120977",
       "last_message_id": "1568965556391120977"
+    },
+    "873": {
+      "tmdb_id": "873",
+      "url": "https://discord.com/channels/994006546805694474/1586817004839501866/1586817004839501866",
+      "title": "The.Color.Purple.1985.CUSTOM.MULTi.VFi.1080p.BluRay.REMUX.AC3.2.0.DTS-HD.MA.5.1.AVC-LiHDL",
+      "updated_at": "2026-12-27T18:44:15.588000+00:00",
+      "thread_id": "1586817004839501866",
+      "last_message_id": "1586817044408565981"
     },
     "88005": {
       "tmdb_id": "88005",
@@ -5241,6 +5353,14 @@
       "updated_at": "2026-09-19T13:10:37.060000+00:00",
       "thread_id": "1550856642353045554",
       "last_message_id": "1550856642353045554"
+    },
+    "90342": {
+      "tmdb_id": "90342",
+      "url": "https://discord.com/channels/994006546805694474/1586789613698027672/1586789613698027672",
+      "title": "Find.a.Place.to.Die.1968.CUSTOM.MULTi.VFi.1080p.BluRay.REMUX.AC3.2.0.LPCM.1.0.AVC-LiHDL",
+      "updated_at": "2026-12-27T16:55:25.031000+00:00",
+      "thread_id": "1586789613698027672",
+      "last_message_id": "1586789613698027672"
     },
     "91010": {
       "tmdb_id": "91010",
